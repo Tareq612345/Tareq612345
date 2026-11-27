@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:1c1c1c&height=190&section=header&text=Tareq&fontColor=ededed&fontSize=52&fontAlignY=38&desc=still%20building%20in%20the%20dark&descAlignY=64&descSize=15" width="100%" />
+# Tareq
 
 **Computer & AI student** &nbsp;·&nbsp; building things that did not exist yesterday
+
+<sub><i>still building in the dark</i></sub>
 
 </div>
 
@@ -37,7 +39,9 @@ Most of what I know came from opening a blank file and staying with the problem 
 
 <div align="center">
 
-> The night is darkest just before the dawn.
+<i>The night is darkest just before the dawn.</i>
+
+<br />
 
 <sub>اصنع. اتعلّم. اعِد الكرّة.</sub>
 
